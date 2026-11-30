@@ -33,6 +33,12 @@ sudo ./autoaspm.sh
 Run the script once with Nix:
 
 ```bash
+sudo nix run git+https://github.com/ljan/shell-auto-ASPM
+```
+
+or after cloning the repository:
+
+```bash
 sudo nix run .
 ```
 
